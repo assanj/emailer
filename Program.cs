@@ -27,7 +27,7 @@ namespace emailer
         /// Sets the working directory to the executable's directory
         /// This ensures the application looks for files (emailer.ini, emailer.log) 
         /// in the correct directory, not in temporary CI/CD folders
-        /// kms 123456
+        /// kms 1234567
         /// </summary>
         static void SetWorkingDirectoryToExecutable()
         {
